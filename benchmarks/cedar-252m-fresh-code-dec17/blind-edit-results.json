@@ -1,0 +1,23 @@
+{
+  "scope": "12 authored software corrections, held from all fits. Actual generated full function, 150-token exact match plus interpreter correctness; no forced header, no repair, no external model. Not officially Level 10.",
+  "scores": {
+    "base": {
+      "cases": 12,
+      "syntax": 0,
+      "correct_signature": 0,
+      "behavior": 0
+    },
+    "fresh": {
+      "cases": 12,
+      "syntax": 0,
+      "correct_signature": 0,
+      "behavior": 0
+    },
+    "replay": {
+      "cases": 12,
+      "syntax": 0,
+      "correct_signature": 0,
+      "behavior": 0
+    }
+  }
+}

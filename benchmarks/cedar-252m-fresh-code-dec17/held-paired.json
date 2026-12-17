@@ -1,0 +1,45 @@
+{
+  "notes": "Paired doc-cluster bootstrap on the fixed sampled windows. These intervals describe held-source sampling uncertainty, not random-seed or real coding uncertainty; lower BPT is better.",
+  "held": {
+    "networkx": {
+      "windows": 64,
+      "documents": 50,
+      "contrasts": {
+        "fresh_minus_base": {
+          "delta_bpt": -0.8775106270134315,
+          "cluster_ci95": [
+            -0.9134694766487887,
+            -0.8425720360516619
+          ]
+        },
+        "fresh_minus_replay": {
+          "delta_bpt": -0.9142788081440185,
+          "cluster_ci95": [
+            -0.9488605399099622,
+            -0.8807138380373611
+          ]
+        }
+      }
+    },
+    "pytest": {
+      "windows": 64,
+      "documents": 31,
+      "contrasts": {
+        "fresh_minus_base": {
+          "delta_bpt": -0.773672612188344,
+          "cluster_ci95": [
+            -0.8309029167280191,
+            -0.7156477545178569
+          ]
+        },
+        "fresh_minus_replay": {
+          "delta_bpt": -0.7991180469923364,
+          "cluster_ci95": [
+            -0.85566155606172,
+            -0.7413204397476123
+          ]
+        }
+      }
+    }
+  }
+}

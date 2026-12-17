@@ -1,0 +1,140 @@
+{
+  "protocol": {
+    "array_file_sha256": "c28a10220c433500ad6dac30ccd0819684ec2cf5c159977d429cedf77db5a3b9",
+    "train_arrays": {
+      "wiki": {
+        "hash": "45c2f364060616fa071bf00ecd67476e46c24cde10c4567725acde37c0dc5a5b",
+        "available_nonoverlapping": 5764
+      },
+      "python": {
+        "hash": "f7f9d8b7114c18e53a68ff834ca910b0a736572bfb9a18872d0073761636caad",
+        "available_nonoverlapping": 4627
+      },
+      "stories": {
+        "hash": "ef2dc39c24d15232c0d5d16d7b33c910f8ac4e1f0e874dba16a4f43c66e384d7",
+        "available_nonoverlapping": 5130
+      }
+    },
+    "shared_python_uses_replacement": false,
+    "unique_windows": {
+      "code_old": 2048,
+      "shared_wiki": 2048,
+      "shared_stories": 2048,
+      "shared_python": 2048
+    },
+    "exact_targets_per_arm": 4194304,
+    "fresh_code_targets": 1048576,
+    "updates": 1024,
+    "shared_story_doc_markers_allowed": true,
+    "scope": "Schedule only, not a training result. Preserve same optimizer state, microbatch order and configured LR between arms. The three replay arrays are shared. code_new is a [document index, local token offset] pair; all others are global offsets. Take two offsets per array per update in file order; code_new or code_old, never both. Evaluate on fixed held packages without tuning on them."
+  },
+  "base": {
+    "prior": {
+      "wiki": {
+        "bits": 6.044077076017857,
+        "n": 8192,
+        "top1": 0.2882080078125
+      },
+      "python": {
+        "bits": 4.820455808076076,
+        "n": 8192,
+        "top1": 0.425048828125
+      },
+      "stories": {
+        "bits": 3.251178439706564,
+        "n": 8192,
+        "top1": 0.525146484375
+      },
+      "cpython": {
+        "bits": 2.6298689585528336,
+        "n": 8192,
+        "top1": 0.6788330078125
+      }
+    },
+    "dev": {
+      "packaging": {
+        "bits": 5.6088507298854555,
+        "top1": 0.3523356119791667,
+        "n": 24576,
+        "windows": 64
+      }
+    }
+  },
+  "arms": {
+    "replay": {
+      "train_seconds": 224.40599999949336,
+      "active_targets": 4194304,
+      "projected_tps": 18690.694544751343,
+      "peak_allocated_gib": 5.082674980163574,
+      "dev": {
+        "packaging": {
+          "bits": 5.645443077216683,
+          "top1": 0.3493245442708333,
+          "n": 24576,
+          "windows": 64
+        }
+      },
+      "prior": {
+        "wiki": {
+          "bits": 6.08906526863575,
+          "n": 8192,
+          "top1": 0.2845458984375
+        },
+        "python": {
+          "bits": 4.8415678095771,
+          "n": 8192,
+          "top1": 0.4256591796875
+        },
+        "stories": {
+          "bits": 3.2716942727565765,
+          "n": 8192,
+          "top1": 0.522705078125
+        },
+        "cpython": {
+          "bits": 2.571741183841368,
+          "n": 8192,
+          "top1": 0.6856689453125
+        }
+      },
+      "sha256": "ce39cf6ec04602184cda791a6d9fed9b25a189c12c76c3b857002239d42fa062"
+    },
+    "fresh": {
+      "train_seconds": 225.10799999907613,
+      "active_targets": 4194304,
+      "projected_tps": 18632.40755556095,
+      "peak_allocated_gib": 5.082704544067383,
+      "dev": {
+        "packaging": {
+          "bits": 4.810944759780318,
+          "top1": 0.3900553385416667,
+          "n": 24576,
+          "windows": 64
+        }
+      },
+      "prior": {
+        "wiki": {
+          "bits": 6.01128975301981,
+          "n": 8192,
+          "top1": 0.2904052734375
+        },
+        "python": {
+          "bits": 4.356056742137298,
+          "n": 8192,
+          "top1": 0.439208984375
+        },
+        "stories": {
+          "bits": 3.2302249297499657,
+          "n": 8192,
+          "top1": 0.524658203125
+        },
+        "cpython": {
+          "bits": 2.5598423219053075,
+          "n": 8192,
+          "top1": 0.6785888671875
+        }
+      },
+      "sha256": "902110be809049254e634485cc1f94d71770c12ef8e960c4b889d8c77292d74f"
+    }
+  },
+  "claim": "One matched data comparison. Fixed warm AdamW at low LR. Package LM prediction and general retention are not software task passes."
+}
