@@ -1,0 +1,209 @@
+{
+  "notes": {
+    "behavior": "unchanged original restricted test passing result; generation with a known function header is not free whole-function authoring",
+    "bound_names": "all referenced names are defined by the supplied argument, earlier single-target assignments or allowlisted min/max/abs; separate argument use check",
+    "order_and_literals": "recognizer restricted to two supported primitive AST operations; equivalent but different syntax may pass behavior without satisfying these axes",
+    "counts": "Independent counts on all attempts, not a weighted success metric. Direct/reversed condition does not alter scoring. Extra prefix is experimental assistance."
+  },
+  "modes": {
+    "normal": {
+      "all": {
+        "n": 50,
+        "stop_marker": 50,
+        "syntax": 49,
+        "bound_names": 1,
+        "uses_argument": 1,
+        "recognizable_two_step_form": 48,
+        "operation_choice": 27,
+        "order": 27,
+        "literals": 13,
+        "behavior": 0
+      },
+      "direct": {
+        "n": 25,
+        "stop_marker": 25,
+        "syntax": 24,
+        "bound_names": 1,
+        "uses_argument": 1,
+        "recognizable_two_step_form": 23,
+        "operation_choice": 9,
+        "order": 9,
+        "literals": 4,
+        "behavior": 0
+      },
+      "reverse": {
+        "n": 25,
+        "stop_marker": 25,
+        "syntax": 25,
+        "bound_names": 0,
+        "uses_argument": 0,
+        "recognizable_two_step_form": 25,
+        "operation_choice": 18,
+        "order": 18,
+        "literals": 9,
+        "behavior": 0
+      },
+      "unknown_names": [
+        [
+          "b",
+          10
+        ],
+        [
+          "marg",
+          8
+        ],
+        [
+          "expos",
+          8
+        ],
+        [
+          "delt",
+          7
+        ],
+        [
+          "value",
+          3
+        ],
+        [
+          "entry",
+          3
+        ],
+        [
+          "score",
+          3
+        ],
+        [
+          "length",
+          2
+        ],
+        [
+          "deg",
+          1
+        ],
+        [
+          "execut",
+          1
+        ]
+      ]
+    },
+    "indent": {
+      "all": {
+        "n": 50,
+        "stop_marker": 50,
+        "syntax": 0,
+        "bound_names": 0,
+        "uses_argument": 0,
+        "recognizable_two_step_form": 0,
+        "operation_choice": 0,
+        "order": 0,
+        "literals": 0,
+        "behavior": 0
+      },
+      "direct": {
+        "n": 25,
+        "stop_marker": 25,
+        "syntax": 0,
+        "bound_names": 0,
+        "uses_argument": 0,
+        "recognizable_two_step_form": 0,
+        "operation_choice": 0,
+        "order": 0,
+        "literals": 0,
+        "behavior": 0
+      },
+      "reverse": {
+        "n": 25,
+        "stop_marker": 25,
+        "syntax": 0,
+        "bound_names": 0,
+        "uses_argument": 0,
+        "recognizable_two_step_form": 0,
+        "operation_choice": 0,
+        "order": 0,
+        "literals": 0,
+        "behavior": 0
+      },
+      "unknown_names": []
+    },
+    "scaffold": {
+      "all": {
+        "n": 50,
+        "stop_marker": 50,
+        "syntax": 48,
+        "bound_names": 27,
+        "uses_argument": 10,
+        "recognizable_two_step_form": 30,
+        "operation_choice": 18,
+        "order": 18,
+        "literals": 12,
+        "behavior": 2
+      },
+      "direct": {
+        "n": 25,
+        "stop_marker": 25,
+        "syntax": 24,
+        "bound_names": 12,
+        "uses_argument": 5,
+        "recognizable_two_step_form": 16,
+        "operation_choice": 12,
+        "order": 12,
+        "literals": 7,
+        "behavior": 0
+      },
+      "reverse": {
+        "n": 25,
+        "stop_marker": 25,
+        "syntax": 24,
+        "bound_names": 15,
+        "uses_argument": 5,
+        "recognizable_two_step_form": 14,
+        "operation_choice": 6,
+        "order": 6,
+        "literals": 5,
+        "behavior": 2
+      },
+      "unknown_names": [
+        [
+          "b",
+          5
+        ],
+        [
+          "length",
+          3
+        ],
+        [
+          "exposed",
+          3
+        ],
+        [
+          "result",
+          2
+        ],
+        [
+          "expos",
+          2
+        ],
+        [
+          "utc",
+          1
+        ],
+        [
+          "T",
+          1
+        ],
+        [
+          "ndelt",
+          1
+        ],
+        [
+          "marg",
+          1
+        ],
+        [
+          "n",
+          1
+        ]
+      ]
+    }
+  }
+}

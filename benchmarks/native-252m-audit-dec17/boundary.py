@@ -24,11 +24,11 @@ def test(rows):
     gold_tokens_split=split[max(0,start-2):start+6],prefix_suffix=p[-38:],answer_start=y[:41],token_counts=splits))
   if status.startswith('unsupported:'):
    reason=status.split(':',1)[1]
-   if re.search(r'\\bline \\d',reason):reason='syntax_error'
+   if re.search(r'\bline \d',reason):reason='syntax_error'
    buckets[reason]+=1
   else:buckets[status]+=1
   signals['generated_marker']+=bool(re.search(r'\n\s*###(?:\s|$)',reply))
-  signals['non_indented_first_line']+=bool(re.match(r'[^\\s]',reply))
+  signals['non_indented_first_line']+=bool(re.match(r'[^\s]',reply))
   signals['generated_second_function']+=bool(re.search(r'(?m)^def ',reply))
  return dict(rows=len(rows),seam_mismatches=len(findings),buckets=dict(buckets),signals=dict(signals),examples=findings[:3])
 r={'tokenizer':{'unk':tok.token_to_id('<unk>'),'doc':tok.token_to_id('<doc>'),'separate_eos':tok.token_to_id('<eos>')},
