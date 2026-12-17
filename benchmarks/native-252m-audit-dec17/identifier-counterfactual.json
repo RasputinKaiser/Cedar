@@ -1,0 +1,81 @@
+{
+  "controls": 12,
+  "scope": "Prior familiar-format 252M generations; known header; no re-decoding or weight changes.",
+  "modes": {
+    "normal": {
+      "all": {
+        "n": 50,
+        "outside_grammar": 1,
+        "raw": 0,
+        "assisted": 13,
+        "repair_only_pass": 13,
+        "original_judge_pass": 0,
+        "one_alias": 48,
+        "already_bound": 1
+      },
+      "direct": {
+        "n": 25,
+        "outside_grammar": 1,
+        "raw": 0,
+        "assisted": 4,
+        "repair_only_pass": 4,
+        "original_judge_pass": 0,
+        "one_alias": 23,
+        "already_bound": 1
+      },
+      "reverse": {
+        "n": 25,
+        "one_alias": 25,
+        "raw": 0,
+        "assisted": 9,
+        "repair_only_pass": 9,
+        "original_judge_pass": 0
+      },
+      "both_directions": {
+        "n": 25,
+        "raw": 0,
+        "assisted": 4
+      }
+    },
+    "scaffold": {
+      "all": {
+        "n": 50,
+        "already_bound": 25,
+        "raw": 2,
+        "assisted": 12,
+        "repair_only_pass": 10,
+        "original_judge_pass": 2,
+        "outside_grammar": 5,
+        "one_alias": 18,
+        "ambiguous_binding": 2
+      },
+      "direct": {
+        "n": 25,
+        "already_bound": 10,
+        "raw": 0,
+        "assisted": 7,
+        "repair_only_pass": 7,
+        "original_judge_pass": 0,
+        "one_alias": 10,
+        "outside_grammar": 4,
+        "ambiguous_binding": 1
+      },
+      "reverse": {
+        "n": 25,
+        "already_bound": 15,
+        "raw": 2,
+        "assisted": 5,
+        "repair_only_pass": 3,
+        "original_judge_pass": 2,
+        "outside_grammar": 1,
+        "one_alias": 8,
+        "ambiguous_binding": 1
+      },
+      "both_directions": {
+        "n": 25,
+        "raw": 0,
+        "assisted": 2
+      }
+    }
+  }
+}

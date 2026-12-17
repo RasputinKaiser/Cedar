@@ -1,0 +1,323 @@
+{
+  "note": "Counterfactual token assignments; gap is filler length, actual lookup distance also includes key/foil tokens. All-attention bypass is coarse; results do not identify individual heads or training transitions.",
+  "panels": {
+    "7M-intact": {
+      "gap8_key1": {
+        "n": 240,
+        "correct": 126,
+        "ties": 0,
+        "both_correct": 9,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.19799906412760418,
+        "paired_bootstrap95_mean_margin": [
+          0.08975489934285481,
+          0.3240077336629232
+        ]
+      },
+      "gap8_key3": {
+        "n": 240,
+        "correct": 126,
+        "ties": 1,
+        "both_correct": 9,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.1906428337097168,
+        "paired_bootstrap95_mean_margin": [
+          0.09565337498982747,
+          0.29712562561035155
+        ]
+      },
+      "gap48_key1": {
+        "n": 240,
+        "correct": 120,
+        "ties": 1,
+        "both_correct": 2,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.1119584878285726,
+        "paired_bootstrap95_mean_margin": [
+          0.06521978378295899,
+          0.1698572317759196
+        ]
+      },
+      "gap48_key3": {
+        "n": 240,
+        "correct": 123,
+        "ties": 1,
+        "both_correct": 5,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.17178757985432944,
+        "paired_bootstrap95_mean_margin": [
+          0.07678289413452148,
+          0.29766882260640465
+        ]
+      },
+      "gap144_key1": {
+        "n": 240,
+        "correct": 120,
+        "ties": 0,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.011380513509114584,
+        "paired_bootstrap95_mean_margin": [
+          0.00436859130859375,
+          0.01952330271402995
+        ]
+      },
+      "gap144_key3": {
+        "n": 240,
+        "correct": 122,
+        "ties": 0,
+        "both_correct": 2,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.03412787119547526,
+        "paired_bootstrap95_mean_margin": [
+          0.010629256566365559,
+          0.06554671128590901
+        ]
+      },
+      "gap320_key1": {
+        "n": 240,
+        "correct": 121,
+        "ties": 0,
+        "both_correct": 1,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.004188328981399536,
+        "paired_bootstrap95_mean_margin": [
+          -0.00029152433077494306,
+          0.009126342087984084
+        ]
+      },
+      "gap320_key3": {
+        "n": 240,
+        "correct": 120,
+        "ties": 0,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.010235595703125,
+        "paired_bootstrap95_mean_margin": [
+          0.004959615071614583,
+          0.016114044189453128
+        ]
+      }
+    },
+    "252M-intact": {
+      "gap8_key1": {
+        "n": 240,
+        "correct": 132,
+        "ties": 1,
+        "both_correct": 18,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.4193890889485677,
+        "paired_bootstrap95_mean_margin": [
+          0.28498309453328446,
+          0.5587363878885905
+        ]
+      },
+      "gap8_key3": {
+        "n": 240,
+        "correct": 139,
+        "ties": 0,
+        "both_correct": 21,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.5662969807783763,
+        "paired_bootstrap95_mean_margin": [
+          0.42882578298449514,
+          0.7126588518420856
+        ]
+      },
+      "gap48_key1": {
+        "n": 240,
+        "correct": 119,
+        "ties": 0,
+        "both_correct": 3,
+        "pairs": 120,
+        "full_vocab_top1": 1,
+        "mean_logit_advantage": 0.23830413818359375,
+        "paired_bootstrap95_mean_margin": [
+          0.1460154851277669,
+          0.3436293601989746
+        ]
+      },
+      "gap48_key3": {
+        "n": 240,
+        "correct": 128,
+        "ties": 0,
+        "both_correct": 9,
+        "pairs": 120,
+        "full_vocab_top1": 1,
+        "mean_logit_advantage": 0.3380522092183431,
+        "paired_bootstrap95_mean_margin": [
+          0.21216116348902386,
+          0.5100287199020386
+        ]
+      },
+      "gap144_key1": {
+        "n": 240,
+        "correct": 120,
+        "ties": 0,
+        "both_correct": 1,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.04932594299316406,
+        "paired_bootstrap95_mean_margin": [
+          0.029496431350708008,
+          0.07383338610331217
+        ]
+      },
+      "gap144_key3": {
+        "n": 240,
+        "correct": 125,
+        "ties": 0,
+        "both_correct": 5,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.13353118896484376,
+        "paired_bootstrap95_mean_margin": [
+          0.06421305338541666,
+          0.2235727310180664
+        ]
+      },
+      "gap320_key1": {
+        "n": 240,
+        "correct": 120,
+        "ties": 0,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.023915672302246095,
+        "paired_bootstrap95_mean_margin": [
+          0.013533584276835124,
+          0.0367097536722819
+        ]
+      },
+      "gap320_key3": {
+        "n": 240,
+        "correct": 120,
+        "ties": 0,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.02383728822072347,
+        "paired_bootstrap95_mean_margin": [
+          0.015188889702161153,
+          0.03321108818054199
+        ]
+      }
+    },
+    "252M-no_attention": {
+      "gap8_key1": {
+        "n": 240,
+        "correct": 114,
+        "ties": 1,
+        "both_correct": 2,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": -0.014334615071614583,
+        "paired_bootstrap95_mean_margin": [
+          -0.08905181884765626,
+          0.06208877563476562
+        ]
+      },
+      "gap8_key3": {
+        "n": 240,
+        "correct": 123,
+        "ties": 1,
+        "both_correct": 7,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.012465461095174154,
+        "paired_bootstrap95_mean_margin": [
+          -0.03437773784001669,
+          0.05856027205785116
+        ]
+      },
+      "gap48_key1": {
+        "n": 240,
+        "correct": 119,
+        "ties": 0,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": -0.008569844563802083,
+        "paired_bootstrap95_mean_margin": [
+          -0.03135337829589844,
+          0.014053726196289062
+        ]
+      },
+      "gap48_key3": {
+        "n": 240,
+        "correct": 119,
+        "ties": 1,
+        "both_correct": 2,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.013557998339335124,
+        "paired_bootstrap95_mean_margin": [
+          0.0002306590477625529,
+          0.026994461814562477
+        ]
+      },
+      "gap144_key1": {
+        "n": 240,
+        "correct": 121,
+        "ties": 0,
+        "both_correct": 1,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 0.004024124145507813,
+        "paired_bootstrap95_mean_margin": [
+          0.0007530371348063151,
+          0.007397063573201497
+        ]
+      },
+      "gap144_key3": {
+        "n": 240,
+        "correct": 119,
+        "ties": 2,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 7.311503092447917e-06,
+        "paired_bootstrap95_mean_margin": [
+          -0.0021689653396606444,
+          0.0022081454594930013
+        ]
+      },
+      "gap320_key1": {
+        "n": 240,
+        "correct": 119,
+        "ties": 2,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": -0.0005938212076822916,
+        "paired_bootstrap95_mean_margin": [
+          -0.0012265523274739584,
+          2.2284189860026042e-05
+        ]
+      },
+      "gap320_key3": {
+        "n": 240,
+        "correct": 120,
+        "ties": 0,
+        "both_correct": 0,
+        "pairs": 120,
+        "full_vocab_top1": 0,
+        "mean_logit_advantage": 1.7293294270833333e-05,
+        "paired_bootstrap95_mean_margin": [
+          -0.0007008870442708333,
+          0.0007275899251302084
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "parameters": {
+    "embedding_tied": 4194304,
+    "depthwise_causal_conv": 73728,
+    "gated_projection": 226492416,
+    "attention_projection": 20971520,
+    "normalization": 49152
+  },
+  "total_parameters": 251781120,
+  "samples": {
+    "wiki": {
+      "source_positions": 3270181,
+      "positions_seen": 2982937,
+      "target_exposures": 7988224,
+      "exposures_per_source_position": 2.4427467470454998,
+      "coverage": 0.9121626601096392
+    },
+    "python": {
+      "source_positions": 2604583,
+      "positions_seen": 2555879,
+      "target_exposures": 10436608,
+      "exposures_per_source_position": 4.0070168622002065,
+      "coverage": 0.9813006535019233
+    },
+    "stories": {
+      "source_positions": 2632243,
+      "positions_seen": 2520072,
+      "target_exposures": 8414208,
+      "exposures_per_source_position": 3.1965924118707885,
+      "coverage": 0.957385773273972
+    },
+    "cpython": {
+      "source_positions": 1243190,
+      "positions_seen": 1237539,
+      "target_exposures": 6715392,
+      "exposures_per_source_position": 5.401742292006853,
+      "coverage": 0.9954544357660534
+    }
+  },
+  "total_target_exposures": 33554432,
+  "distinct_sampled_positions": 9296427,
+  "corpus_positions": 9750197,
+  "exposures_per_parameter": 0.1332682609402961,
+  "distinct_positions_per_parameter": 0.03692265329505246,
+  "fit_seconds": 1609.5650000050664,
+  "training_positions_per_second": 20846.89465780778,
+  "estimated_projected_tflops_per_second": 31.80629063209032,
+  "notes": [
+    "Distinct sampled target positions do not imply distinct text or vocabulary tokens.",
+    "Data replay matches final stored RNG. Overlapping windows do not constitute sequential epochs.",
+    "FLOP rate is a modeled arithmetic estimate, not GPU counters or measured hardware utilization."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090 Ti",
+  "microbatch": 1,
+  "accumulation": 1,
+  "mode": "BF16 autocast; FP32 model and fused AdamW state; LR zero. Random input; warmup then three steps. Memory/timing only.",
+  "measurements": [
+    {
+      "context": 512,
+      "seconds_per_microstep": 0.04557553306221962,
+      "token_positions_per_second": 11234.09789417095,
+      "peak_allocated_gib": 3.794002056121826,
+      "peak_reserved_gib": 4.181640625
+    },
+    {
+      "context": 1024,
+      "seconds_per_microstep": 0.05762079978982607,
+      "token_positions_per_second": 17771.360406920357,
+      "peak_allocated_gib": 4.15219259262085,
+      "peak_reserved_gib": 4.2734375
+    },
+    {
+      "context": 2048,
+      "seconds_per_microstep": 0.08766533310214679,
+      "token_positions_per_second": 23361.572100726415,
+      "peak_allocated_gib": 5.0054144859313965,
+      "peak_reserved_gib": 5.099609375
+    },
+    {
+      "context": 4096,
+      "seconds_per_microstep": 0.15731016670664152,
+      "token_positions_per_second": 26037.732244212733,
+      "peak_allocated_gib": 6.71051549911499,
+      "peak_reserved_gib": 6.958984375
+    },
+    {
+      "context": 8192,
+      "seconds_per_microstep": 0.31716133405764896,
+      "token_positions_per_second": 25829.125811757927,
+      "peak_allocated_gib": 10.12073278427124,
+      "peak_reserved_gib": 10.423828125
+    }
+  ]
+}
