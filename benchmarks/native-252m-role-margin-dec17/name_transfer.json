@@ -1,0 +1,162 @@
+{
+  "sft": {
+    "unseen_names": {
+      "n": 64,
+      "pairs": 32,
+      "rank": [
+        20,
+        19,
+        7
+      ],
+      "syntax": [
+        32,
+        32,
+        32
+      ],
+      "names": [
+        0,
+        0,
+        0
+      ],
+      "role_order": [
+        0,
+        0,
+        0
+      ],
+      "operators": [
+        20,
+        21,
+        18
+      ],
+      "behavior": [
+        0,
+        0,
+        0
+      ],
+      "oracle": [
+        12,
+        13,
+        6
+      ]
+    },
+    "seen_names": {
+      "n": 64,
+      "pairs": 32,
+      "rank": [
+        17,
+        16,
+        7
+      ],
+      "syntax": [
+        32,
+        32,
+        32
+      ],
+      "names": [
+        8,
+        11,
+        5
+      ],
+      "role_order": [
+        3,
+        1,
+        0
+      ],
+      "operators": [
+        25,
+        23,
+        20
+      ],
+      "behavior": [
+        0,
+        2,
+        0
+      ],
+      "oracle": [
+        8,
+        6,
+        4
+      ]
+    }
+  },
+  "role_margin": {
+    "unseen_names": {
+      "n": 64,
+      "pairs": 32,
+      "rank": [
+        19,
+        11,
+        5
+      ],
+      "syntax": [
+        30,
+        30,
+        29
+      ],
+      "names": [
+        0,
+        0,
+        0
+      ],
+      "role_order": [
+        0,
+        0,
+        0
+      ],
+      "operators": [
+        12,
+        10,
+        10
+      ],
+      "behavior": [
+        0,
+        0,
+        0
+      ],
+      "oracle": [
+        4,
+        2,
+        1
+      ]
+    },
+    "seen_names": {
+      "n": 64,
+      "pairs": 32,
+      "rank": [
+        13,
+        14,
+        5
+      ],
+      "syntax": [
+        31,
+        31,
+        30
+      ],
+      "names": [
+        8,
+        4,
+        1
+      ],
+      "role_order": [
+        1,
+        0,
+        0
+      ],
+      "operators": [
+        15,
+        18,
+        13
+      ],
+      "behavior": [
+        0,
+        1,
+        0
+      ],
+      "oracle": [
+        2,
+        5,
+        2
+      ]
+    }
+  }
+}

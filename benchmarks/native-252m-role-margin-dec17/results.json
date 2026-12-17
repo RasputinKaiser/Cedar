@@ -1,0 +1,471 @@
+{
+  "parameters": 251781120,
+  "controls": "Independent integer oracle checks on both name mappings; original and swapped briefs have identical signature, candidate expressions, arithmetic and constants.",
+  "metrics": "Each metric is [direct, swapped, both] for matched prompt pairs; rank is assisted between two supplied candidates; generation starts after known signature and return.",
+  "comparisons": {
+    "base": {
+      "seconds": 0,
+      "forward_positions": 0,
+      "supervised_targets": 0,
+      "unique_paired_rows": 0,
+      "history": [],
+      "panels": {
+        "transfer": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            16,
+            17,
+            2
+          ],
+          "syntax": [
+            21,
+            19,
+            11
+          ],
+          "names": [
+            0,
+            0,
+            0
+          ],
+          "role_order": [
+            0,
+            0,
+            0
+          ],
+          "operators": [
+            0,
+            0,
+            0
+          ],
+          "behavior": [
+            0,
+            0,
+            0
+          ],
+          "oracle": [
+            0,
+            0,
+            0
+          ]
+        },
+        "novel": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            12,
+            15,
+            0
+          ],
+          "syntax": [
+            21,
+            20,
+            14
+          ],
+          "names": [
+            0,
+            0,
+            0
+          ],
+          "role_order": [
+            0,
+            0,
+            0
+          ],
+          "operators": [
+            0,
+            0,
+            0
+          ],
+          "behavior": [
+            0,
+            0,
+            0
+          ],
+          "oracle": [
+            0,
+            0,
+            0
+          ]
+        },
+        "seen": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            18,
+            16,
+            2
+          ],
+          "syntax": [
+            22,
+            21,
+            15
+          ],
+          "names": [
+            0,
+            0,
+            0
+          ],
+          "role_order": [
+            0,
+            0,
+            0
+          ],
+          "operators": [
+            0,
+            0,
+            0
+          ],
+          "behavior": [
+            0,
+            0,
+            0
+          ],
+          "oracle": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "retention": {
+        "wiki": {
+          "bits": 6.044077076017857,
+          "top1": 0.2882080078125
+        },
+        "python": {
+          "bits": 4.820455808076076,
+          "top1": 0.425048828125
+        },
+        "stories": {
+          "bits": 3.251178439706564,
+          "top1": 0.525146484375
+        },
+        "cpython": {
+          "bits": 2.6298689585528336,
+          "top1": 0.6788330078125
+        }
+      }
+    },
+    "sft": {
+      "seconds": 21.440640300512314,
+      "forward_positions": 405504,
+      "supervised_targets": 125742,
+      "unique_paired_rows": 627,
+      "history": [
+        {
+          "step": 96,
+          "ce": 0.7944225668907166,
+          "margin_penalty": 1.2847566604614258
+        },
+        {
+          "step": 192,
+          "ce": 1.4457464218139648,
+          "margin_penalty": 1.7914233207702637
+        },
+        {
+          "step": 288,
+          "ce": 1.4817346334457397,
+          "margin_penalty": 0.18070724606513977
+        }
+      ],
+      "panels": {
+        "transfer": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            20,
+            19,
+            7
+          ],
+          "syntax": [
+            32,
+            32,
+            32
+          ],
+          "names": [
+            0,
+            0,
+            0
+          ],
+          "role_order": [
+            0,
+            0,
+            0
+          ],
+          "operators": [
+            20,
+            21,
+            18
+          ],
+          "behavior": [
+            0,
+            0,
+            0
+          ],
+          "oracle": [
+            12,
+            13,
+            6
+          ]
+        },
+        "novel": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            14,
+            17,
+            3
+          ],
+          "syntax": [
+            31,
+            31,
+            30
+          ],
+          "names": [
+            0,
+            0,
+            0
+          ],
+          "role_order": [
+            0,
+            0,
+            0
+          ],
+          "operators": [
+            0,
+            0,
+            0
+          ],
+          "behavior": [
+            0,
+            0,
+            0
+          ],
+          "oracle": [
+            0,
+            0,
+            0
+          ]
+        },
+        "seen": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            31,
+            32,
+            31
+          ],
+          "syntax": [
+            32,
+            31,
+            31
+          ],
+          "names": [
+            18,
+            19,
+            14
+          ],
+          "role_order": [
+            15,
+            16,
+            11
+          ],
+          "operators": [
+            27,
+            22,
+            21
+          ],
+          "behavior": [
+            9,
+            10,
+            7
+          ],
+          "oracle": [
+            12,
+            12,
+            9
+          ]
+        }
+      },
+      "retention": {
+        "wiki": {
+          "bits": 6.212550483644009,
+          "top1": 0.277099609375
+        },
+        "python": {
+          "bits": 4.90365591738373,
+          "top1": 0.4217529296875
+        },
+        "stories": {
+          "bits": 3.372186530381441,
+          "top1": 0.5152587890625
+        },
+        "cpython": {
+          "bits": 2.7358791155274957,
+          "top1": 0.6727294921875
+        }
+      }
+    },
+    "role_margin": {
+      "seconds": 21.405796699225903,
+      "forward_positions": 405504,
+      "supervised_targets": 125742,
+      "unique_paired_rows": 627,
+      "history": [
+        {
+          "step": 96,
+          "ce": 0.8823994398117065,
+          "margin_penalty": 0.6179326772689819
+        },
+        {
+          "step": 192,
+          "ce": 1.427863359451294,
+          "margin_penalty": 0.0009353173663839698
+        },
+        {
+          "step": 288,
+          "ce": 1.5051531791687012,
+          "margin_penalty": 0.0005807445850223303
+        }
+      ],
+      "panels": {
+        "transfer": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            19,
+            11,
+            5
+          ],
+          "syntax": [
+            30,
+            30,
+            29
+          ],
+          "names": [
+            0,
+            0,
+            0
+          ],
+          "role_order": [
+            0,
+            0,
+            0
+          ],
+          "operators": [
+            12,
+            10,
+            10
+          ],
+          "behavior": [
+            0,
+            0,
+            0
+          ],
+          "oracle": [
+            4,
+            2,
+            1
+          ]
+        },
+        "novel": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            15,
+            18,
+            2
+          ],
+          "syntax": [
+            29,
+            25,
+            25
+          ],
+          "names": [
+            0,
+            0,
+            0
+          ],
+          "role_order": [
+            0,
+            0,
+            0
+          ],
+          "operators": [
+            0,
+            0,
+            0
+          ],
+          "behavior": [
+            0,
+            0,
+            0
+          ],
+          "oracle": [
+            0,
+            0,
+            0
+          ]
+        },
+        "seen": {
+          "n": 64,
+          "pairs": 32,
+          "rank": [
+            32,
+            32,
+            32
+          ],
+          "syntax": [
+            32,
+            32,
+            32
+          ],
+          "names": [
+            27,
+            24,
+            24
+          ],
+          "role_order": [
+            27,
+            24,
+            24
+          ],
+          "operators": [
+            18,
+            18,
+            16
+          ],
+          "behavior": [
+            7,
+            6,
+            6
+          ],
+          "oracle": [
+            11,
+            7,
+            7
+          ]
+        }
+      },
+      "retention": {
+        "wiki": {
+          "bits": 6.207238994538784,
+          "top1": 0.2760009765625
+        },
+        "python": {
+          "bits": 4.8907693536020815,
+          "top1": 0.4227294921875
+        },
+        "stories": {
+          "bits": 3.3492177426815033,
+          "top1": 0.52001953125
+        },
+        "cpython": {
+          "bits": 2.737303130910732,
+          "top1": 0.6676025390625
+        }
+      }
+    }
+  }
+}
