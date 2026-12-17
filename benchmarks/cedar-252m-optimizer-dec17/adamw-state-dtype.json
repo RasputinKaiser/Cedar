@@ -1,0 +1,15 @@
+{
+  "torch": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 3090 Ti",
+  "parameter_and_gradient_dtype": "float32",
+  "fp32_moment": {
+    "supported_on_this_host": true,
+    "updated": true,
+    "moment_dtype": "torch.float32"
+  },
+  "bf16_moment": {
+    "supported_on_this_host": false,
+    "error": "Tensors of the same index must be on the same device and the same dtype except `step` tensors that can be CPU and float32/64 notwithstanding"
+  },
+  "scope": "One native functional fused step; not a test of bitsandbytes, foreach fallback, or algorithm quality."
+}
