@@ -1,0 +1,274 @@
+{
+  "design": {
+    "steps": 384,
+    "batch": 8,
+    "length": 160,
+    "seeds": [
+      5308,
+      11872
+    ],
+    "lr": 0.0001,
+    "weight_decay": 0.05,
+    "matched": "same starting checkpoint, token batches, LR schedule, clipping, BF16 forward and GPU",
+    "caveat": "local application of Muon-style matrix scaling, no per-optimizer LR sweep, 2 seeds, brief continuation of 7.19M; no claim for 252M or from-scratch regime",
+    "split": "for each fused 2D value/gate weight, orthogonalize row halves independently; other hidden matrices normal Muon; embeddings, norm, depthwise parameters AdamW"
+  },
+  "parent": {
+    "wiki": {
+      "bits": 5.965675160288811,
+      "top1": 0.278076171875,
+      "n": 8192
+    },
+    "python": {
+      "bits": 4.889757063239813,
+      "top1": 0.385498046875,
+      "n": 8192
+    },
+    "stories": {
+      "bits": 3.208647284656763,
+      "top1": 0.5089111328125,
+      "n": 8192
+    },
+    "cpython": {
+      "bits": 4.822797976434231,
+      "top1": 0.37939453125,
+      "n": 8192
+    }
+  },
+  "runs": [
+    {
+      "seed": 5308,
+      "arm": "adamw",
+      "seconds": 5.3440000005066395,
+      "sampled_positions": 491520,
+      "loss_snapshots": [
+        1.8347288370132446,
+        3.9809203147888184,
+        1.7453086376190186,
+        2.0627312660217285
+      ],
+      "state_bytes": 57532588,
+      "peak_allocated_bytes": 290875904,
+      "allocation_before_run": 37548544,
+      "prediction": {
+        "wiki": {
+          "bits": 6.005865968763828,
+          "top1": 0.2738037109375,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.895716175436974,
+          "top1": 0.38330078125,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.2543198727071285,
+          "top1": 0.501708984375,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 4.584302339702845,
+          "top1": 0.3917236328125,
+          "n": 8192
+        }
+      },
+      "plan_sha": "4e120777bce2f0fca2804e0b919e0be79e32057b1b6fabdcb9a4ab7abfda615d",
+      "heldout_equal_domain_mean_bits": 4.685051089152694
+    },
+    {
+      "seed": 5308,
+      "arm": "muon",
+      "seconds": 11.985000003129244,
+      "sampled_positions": 491520,
+      "loss_snapshots": [
+        1.7797495126724243,
+        3.9681472778320312,
+        1.724391222000122,
+        2.057920455932617
+      ],
+      "state_bytes": 35119220,
+      "peak_allocated_bytes": 266358272,
+      "allocation_before_run": 71627264,
+      "prediction": {
+        "wiki": {
+          "bits": 5.994449250400066,
+          "top1": 0.27587890625,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.874611187726259,
+          "top1": 0.3841552734375,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.2360436096787453,
+          "top1": 0.506591796875,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 4.573282647877932,
+          "top1": 0.3929443359375,
+          "n": 8192
+        }
+      },
+      "plan_sha": "4e120777bce2f0fca2804e0b919e0be79e32057b1b6fabdcb9a4ab7abfda615d",
+      "heldout_equal_domain_mean_bits": 4.669596673920751
+    },
+    {
+      "seed": 5308,
+      "arm": "split_muon",
+      "seconds": 14.532000001519918,
+      "sampled_positions": 491520,
+      "loss_snapshots": [
+        1.7792068719863892,
+        3.967559814453125,
+        1.7221845388412476,
+        2.057325601577759
+      ],
+      "state_bytes": 35119220,
+      "peak_allocated_bytes": 269209088,
+      "allocation_before_run": 72413696,
+      "prediction": {
+        "wiki": {
+          "bits": 5.993964619934559,
+          "top1": 0.275634765625,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.8743238709867,
+          "top1": 0.3851318359375,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.235947474837303,
+          "top1": 0.5064697265625,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 4.573823340237141,
+          "top1": 0.393798828125,
+          "n": 8192
+        }
+      },
+      "plan_sha": "4e120777bce2f0fca2804e0b919e0be79e32057b1b6fabdcb9a4ab7abfda615d",
+      "heldout_equal_domain_mean_bits": 4.669514826498926
+    },
+    {
+      "seed": 11872,
+      "arm": "split_muon",
+      "seconds": 14.734999999403954,
+      "sampled_positions": 491520,
+      "loss_snapshots": [
+        3.472843885421753,
+        3.9705748558044434,
+        2.2291641235351562,
+        2.2692177295684814
+      ],
+      "state_bytes": 35119220,
+      "peak_allocated_bytes": 269209088,
+      "allocation_before_run": 72413696,
+      "prediction": {
+        "wiki": {
+          "bits": 6.006093829870224,
+          "top1": 0.275146484375,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.868428211659193,
+          "top1": 0.3857421875,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.234777942299843,
+          "top1": 0.5068359375,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 4.585004046559334,
+          "top1": 0.393310546875,
+          "n": 8192
+        }
+      },
+      "plan_sha": "d99fa4ce8da3e5b29c0332da5ba5ece0ef919bfb1f4064f5c2c8655b7d9495d7",
+      "heldout_equal_domain_mean_bits": 4.673576007597148
+    },
+    {
+      "seed": 11872,
+      "arm": "muon",
+      "seconds": 11.875,
+      "sampled_positions": 491520,
+      "loss_snapshots": [
+        3.469296932220459,
+        3.9716880321502686,
+        2.2304491996765137,
+        2.269824743270874
+      ],
+      "state_bytes": 35119220,
+      "peak_allocated_bytes": 269209088,
+      "allocation_before_run": 72413696,
+      "prediction": {
+        "wiki": {
+          "bits": 6.006621263921261,
+          "top1": 0.27490234375,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.8692394979298115,
+          "top1": 0.3858642578125,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.235172875225544,
+          "top1": 0.507568359375,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 4.58453244715929,
+          "top1": 0.393310546875,
+          "n": 8192
+        }
+      },
+      "plan_sha": "d99fa4ce8da3e5b29c0332da5ba5ece0ef919bfb1f4064f5c2c8655b7d9495d7",
+      "heldout_equal_domain_mean_bits": 4.673891521058977
+    },
+    {
+      "seed": 11872,
+      "arm": "adamw",
+      "seconds": 5.2190000005066395,
+      "sampled_positions": 491520,
+      "loss_snapshots": [
+        3.447894334793091,
+        3.997835159301758,
+        2.2532522678375244,
+        2.285104751586914
+      ],
+      "state_bytes": 57532588,
+      "peak_allocated_bytes": 294578688,
+      "allocation_before_run": 48296448,
+      "prediction": {
+        "wiki": {
+          "bits": 6.021506033837795,
+          "top1": 0.2742919921875,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.873263232409954,
+          "top1": 0.3819580078125,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.254989080131054,
+          "top1": 0.5054931640625,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 4.5967517755925655,
+          "top1": 0.3917236328125,
+          "n": 8192
+        }
+      },
+      "plan_sha": "d99fa4ce8da3e5b29c0332da5ba5ece0ef919bfb1f4064f5c2c8655b7d9495d7",
+      "heldout_equal_domain_mean_bits": 4.686627530492842
+    }
+  ]
+}

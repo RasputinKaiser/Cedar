@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "before": {
+    "unseen_total": 0,
+    "both_wordings": 0,
+    "prior": 0,
+    "retention": {
+      "wiki": {
+        "bits": 6.044077076017857,
+        "top1": 0.2882080078125,
+        "n": 8192
+      },
+      "python": {
+        "bits": 4.820455808076076,
+        "top1": 0.425048828125,
+        "n": 8192
+      },
+      "stories": {
+        "bits": 3.251178439706564,
+        "top1": 0.525146484375,
+        "n": 8192
+      },
+      "cpython": {
+        "bits": 2.6298689585528336,
+        "top1": 0.6788330078125,
+        "n": 8192
+      }
+    }
+  },
+  "after": {
+    "unseen_total": 0,
+    "both_wordings": 0,
+    "prior": 0,
+    "retention": {
+      "wiki": {
+        "bits": 6.136140517890453,
+        "top1": 0.2847900390625,
+        "n": 8192
+      },
+      "python": {
+        "bits": 4.974434763658792,
+        "top1": 0.4156494140625,
+        "n": 8192
+      },
+      "stories": {
+        "bits": 3.3074581660330296,
+        "top1": 0.522216796875,
+        "n": 8192
+      },
+      "cpython": {
+        "bits": 2.7916505662724376,
+        "top1": 0.658935546875,
+        "n": 8192
+      }
+    }
+  },
+  "checkpoint_sha256": "4d7518a5b48cf02d551bee82aef7560a06843c27bcc5ad1ee0942a0f73e98d10",
+  "tasks_seen": 3012,
+  "fit_seconds": 37.7799999974668,
+  "fit_and_post_seconds": 54.328000001609325,
+  "config": {
+    "steps": 384,
+    "batch": 12,
+    "seq_length": 176,
+    "precision": "BF16 autocast, FP32 optimizer",
+    "base_sha256": "ac2a04c4eec2fc007fd4a79835924c6a0a87ba50c81d453756dbcca427b9fd71",
+    "verified_contracts": 6400,
+    "oracle_input_checks": 30848,
+    "family_counts": {
+      "13": 360,
+      "14": 351,
+      "4": 382,
+      "3": 413,
+      "11": 369,
+      "10": 353,
+      "9": 387,
+      "1": 366,
+      "6": 404,
+      "12": 400,
+      "5": 382,
+      "2": 359,
+      "16": 332,
+      "7": 412,
+      "0": 367,
+      "15": 366,
+      "8": 397
+    },
+    "train_digest": "502b31c111ee1d115deca7800e4c3e43ece98654a081d787326f76ae7b7a0b32"
+  },
+  "label_positions": 202779
+}

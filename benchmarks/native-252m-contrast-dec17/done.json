@@ -1,0 +1,111 @@
+{
+  "parent": {
+    "groups": 40,
+    "rank_direct": 32,
+    "rank_reverse": 9,
+    "rank_both": 4,
+    "gen_direct": 0,
+    "gen_reverse": 0,
+    "gen_both": 0,
+    "retention": {
+      "wiki": {
+        "bits": 6.114530622959137,
+        "top1": 0.2818603515625,
+        "n": 8192
+      },
+      "python": {
+        "bits": 4.929085867945105,
+        "top1": 0.4193115234375,
+        "n": 8192
+      },
+      "stories": {
+        "bits": 3.3231652192771435,
+        "top1": 0.5223388671875,
+        "n": 8192
+      },
+      "cpython": {
+        "bits": 2.7814426553086378,
+        "top1": 0.6629638671875,
+        "n": 8192
+      }
+    }
+  },
+  "positive": {
+    "groups": 40,
+    "rank_direct": 20,
+    "rank_reverse": 21,
+    "rank_both": 4,
+    "gen_direct": 0,
+    "gen_reverse": 0,
+    "gen_both": 0,
+    "retention": {
+      "wiki": {
+        "bits": 6.185079783201218,
+        "top1": 0.2818603515625,
+        "n": 8192
+      },
+      "python": {
+        "bits": 4.940058488631621,
+        "top1": 0.4168701171875,
+        "n": 8192
+      },
+      "stories": {
+        "bits": 3.3178146965801716,
+        "top1": 0.52490234375,
+        "n": 8192
+      },
+      "cpython": {
+        "bits": 2.7953995679854415,
+        "top1": 0.662841796875,
+        "n": 8192
+      }
+    },
+    "fit": {
+      "seconds": 34.375,
+      "seen_groups": 885,
+      "steps": 320,
+      "forward_positions": 819200,
+      "scored_positions": 225296,
+      "sha256": "25caa4159d66ca15e5badce2590a27cbfb5d07ceb7935734a6518897149da9e2"
+    }
+  },
+  "contrast": {
+    "groups": 40,
+    "rank_direct": 16,
+    "rank_reverse": 24,
+    "rank_both": 0,
+    "gen_direct": 0,
+    "gen_reverse": 0,
+    "gen_both": 0,
+    "retention": {
+      "wiki": {
+        "bits": 6.190665170550346,
+        "top1": 0.2825927734375,
+        "n": 8192
+      },
+      "python": {
+        "bits": 4.957310913829133,
+        "top1": 0.416259765625,
+        "n": 8192
+      },
+      "stories": {
+        "bits": 3.3200009018182755,
+        "top1": 0.5245361328125,
+        "n": 8192
+      },
+      "cpython": {
+        "bits": 2.7975071523105726,
+        "top1": 0.664306640625,
+        "n": 8192
+      }
+    },
+    "fit": {
+      "seconds": 34.546999998390675,
+      "seen_groups": 885,
+      "steps": 320,
+      "forward_positions": 819200,
+      "scored_positions": 225296,
+      "sha256": "76d923d24eab0bd968c4803a60acdca589087aa352f280903d242cd292632423"
+    }
+  }
+}

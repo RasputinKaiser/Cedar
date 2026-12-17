@@ -1,0 +1,237 @@
+{
+  "config": {
+    "seed": 63581,
+    "steps_per_arm": 384,
+    "batch": 12,
+    "sequence_length": 176,
+    "context": 512,
+    "train_pairs": [
+      [
+        "add",
+        "floor"
+      ],
+      [
+        "add",
+        "cap"
+      ],
+      [
+        "add",
+        "abs"
+      ],
+      [
+        "mul",
+        "floor"
+      ],
+      [
+        "mul",
+        "cap"
+      ],
+      [
+        "floor",
+        "neg"
+      ],
+      [
+        "cap",
+        "abs"
+      ],
+      [
+        "cap",
+        "neg"
+      ]
+    ],
+    "unseen_pairs": [
+      [
+        "add",
+        "neg"
+      ],
+      [
+        "mul",
+        "abs"
+      ],
+      [
+        "floor",
+        "cap"
+      ],
+      [
+        "floor",
+        "abs"
+      ],
+      [
+        "abs",
+        "neg"
+      ]
+    ],
+    "train_count_per_arm": 4096,
+    "gold_control_eval_cases": 164,
+    "noncommuting_witness_values": 1316,
+    "base_sha256": "ac2a04c4eec2fc007fd4a79835924c6a0a87ba50c81d453756dbcca427b9fd71",
+    "conditions": {
+      "single": "Each example shows one primitive plus an identity step; fixed two-line code shell. All six primitives represented.",
+      "composed": "Each example joins the two primitives, examples balanced over both directions."
+    },
+    "admission": "No promotion: a single-seed diagnostic. A viable candidate must improve complete unseen groups, reach at least 50% group success, then repeat on new task families with no >0.15 bits/token regression in any retained domain."
+  },
+  "results": {
+    "base": {
+      "unseen_pairs": {
+        "passing_groups": 0,
+        "groups": 25,
+        "passing_cases": 0,
+        "cases": 100,
+        "right_order_rank_groups": 0,
+        "parseable_cases": 3
+      },
+      "known_pairs": {
+        "passing_groups": 0,
+        "groups": 16,
+        "passing_cases": 0,
+        "cases": 64,
+        "right_order_rank_groups": 0,
+        "parseable_cases": 4
+      },
+      "single_transfer": {
+        "passing_groups": 0,
+        "groups": 12,
+        "passing_cases": 0,
+        "cases": 12,
+        "right_order_rank_groups": 0,
+        "parseable_cases": 2
+      },
+      "retention": {
+        "wiki": {
+          "bits": 6.044077076017857,
+          "top1": 0.2882080078125,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.820455808076076,
+          "top1": 0.425048828125,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.251178439706564,
+          "top1": 0.525146484375,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.6298689585528336,
+          "top1": 0.6788330078125,
+          "n": 8192
+        }
+      },
+      "training": null
+    },
+    "single": {
+      "unseen_pairs": {
+        "passing_groups": 0,
+        "groups": 25,
+        "passing_cases": 0,
+        "cases": 100,
+        "right_order_rank_groups": 0,
+        "parseable_cases": 21
+      },
+      "known_pairs": {
+        "passing_groups": 0,
+        "groups": 16,
+        "passing_cases": 0,
+        "cases": 64,
+        "right_order_rank_groups": 0,
+        "parseable_cases": 7
+      },
+      "single_transfer": {
+        "passing_groups": 0,
+        "groups": 12,
+        "passing_cases": 0,
+        "cases": 12,
+        "right_order_rank_groups": 0,
+        "parseable_cases": 0
+      },
+      "retention": {
+        "wiki": {
+          "bits": 6.1118121817708015,
+          "top1": 0.2835693359375,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.909870731178671,
+          "top1": 0.4195556640625,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.319393076002598,
+          "top1": 0.5194091796875,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.7739022786263376,
+          "top1": 0.664794921875,
+          "n": 8192
+        }
+      },
+      "training": {
+        "seconds": 37.625,
+        "answer_labels": 60407,
+        "replay_labels": 135168,
+        "positions": 811008,
+        "seen_examples": 2500,
+        "sha256": "1c321dbbd29e8125183ef5c5a51593dffd1159f416e792b42172758ca6cb825a"
+      }
+    },
+    "composed": {
+      "unseen_pairs": {
+        "passing_groups": 0,
+        "groups": 25,
+        "passing_cases": 2,
+        "cases": 100,
+        "right_order_rank_groups": 2,
+        "parseable_cases": 9
+      },
+      "known_pairs": {
+        "passing_groups": 0,
+        "groups": 16,
+        "passing_cases": 0,
+        "cases": 64,
+        "right_order_rank_groups": 1,
+        "parseable_cases": 0
+      },
+      "single_transfer": {
+        "passing_groups": 0,
+        "groups": 12,
+        "passing_cases": 0,
+        "cases": 12,
+        "right_order_rank_groups": 0,
+        "parseable_cases": 0
+      },
+      "retention": {
+        "wiki": {
+          "bits": 6.114530622959137,
+          "top1": 0.2818603515625,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.929085867945105,
+          "top1": 0.4193115234375,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.3231652192771435,
+          "top1": 0.5223388671875,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.7814426553086378,
+          "top1": 0.6629638671875,
+          "n": 8192
+        }
+      },
+      "training": {
+        "seconds": 37.43800000101328,
+        "answer_labels": 76927,
+        "replay_labels": 135168,
+        "positions": 811008,
+        "seen_examples": 2500,
+        "sha256": "732e26aa4d8b9b94f274339db11d3b49612405547ebe7292c13f005ab3ab89aa"
+      }
+    }
+  }
+}

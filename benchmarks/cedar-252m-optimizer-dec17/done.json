@@ -1,0 +1,390 @@
+{
+  "config": {
+    "steps": 160,
+    "batch": 4,
+    "length": 256,
+    "seeds": [
+      30247,
+      61711
+    ],
+    "lr": 6.5e-05,
+    "wd": 0.07,
+    "domain_mix": {
+      "wiki": 0.24,
+      "python": 0.31,
+      "stories": 0.25,
+      "cpython": 0.2
+    },
+    "starts": "same verified 252M native from-scratch checkpoint; reset optimizer state in every arm",
+    "objective": "identical causal LM replay stream and rewarm, no assistant task claims",
+    "comparison": "fixed token and time, shared schedule levels not optimizer-specific LR sweep, no new weights deployed",
+    "test": "four domains same static 64 held windows each; macro bits per token, lower is better"
+  },
+  "baseline": {
+    "wiki": {
+      "bits": 6.044077076017857,
+      "top1": 0.2882080078125,
+      "n": 8192
+    },
+    "python": {
+      "bits": 4.820455808076076,
+      "top1": 0.425048828125,
+      "n": 8192
+    },
+    "stories": {
+      "bits": 3.251178439706564,
+      "top1": 0.525146484375,
+      "n": 8192
+    },
+    "cpython": {
+      "bits": 2.6298689585528336,
+      "top1": 0.6788330078125,
+      "n": 8192
+    }
+  },
+  "matched": [
+    {
+      "arm": "adamw",
+      "seed": 30247,
+      "steps": 160,
+      "seconds": 10.84400000050664,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "wiki": 39936,
+        "stories": 35840,
+        "python": 52224,
+        "cpython": 35840
+      },
+      "loss": 0.5952838063240051,
+      "optimizer_state_bytes": 2014249484,
+      "training_peak_bytes": 4470154752,
+      "macro_bits": 4.224196989860502,
+      "domains": {
+        "wiki": {
+          "bits": 6.07700901478529,
+          "top1": 0.2880859375,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.871044464991428,
+          "top1": 0.421630859375,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.2875997610390186,
+          "top1": 0.5289306640625,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.661134718626272,
+          "top1": 0.6788330078125,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9",
+      "first160_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9"
+    },
+    {
+      "arm": "muon2",
+      "seed": 30247,
+      "steps": 160,
+      "seconds": 19.297000002115965,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "wiki": 39936,
+        "stories": 35840,
+        "python": 52224,
+        "cpython": 35840
+      },
+      "loss": 0.572860598564148,
+      "optimizer_state_bytes": 1024393556,
+      "training_peak_bytes": 4607629312,
+      "macro_bits": 4.210917928357958,
+      "domains": {
+        "wiki": {
+          "bits": 6.071185424923897,
+          "top1": 0.28955078125,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.85642894951161,
+          "top1": 0.42138671875,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.274796389043331,
+          "top1": 0.526611328125,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.6412609499529935,
+          "top1": 0.6802978515625,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9",
+      "first160_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9"
+    },
+    {
+      "arm": "muon5",
+      "seed": 30247,
+      "steps": 160,
+      "seconds": 28.90599999949336,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "wiki": 39936,
+        "stories": 35840,
+        "python": 52224,
+        "cpython": 35840
+      },
+      "loss": 0.5804638862609863,
+      "optimizer_state_bytes": 1024393556,
+      "training_peak_bytes": 4607629312,
+      "macro_bits": 4.22009393699409,
+      "domains": {
+        "wiki": {
+          "bits": 6.075998459011316,
+          "top1": 0.2882080078125,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.868401801446453,
+          "top1": 0.421142578125,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.288052497431636,
+          "top1": 0.52783203125,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.647922990086954,
+          "top1": 0.6800537109375,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9",
+      "first160_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9"
+    },
+    {
+      "arm": "muon5",
+      "seed": 61711,
+      "steps": 160,
+      "seconds": 28.90599999949336,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "stories": 51200,
+        "wiki": 33792,
+        "cpython": 26624,
+        "python": 52224
+      },
+      "loss": 0.27923235297203064,
+      "optimizer_state_bytes": 1024393556,
+      "training_peak_bytes": 4607629312,
+      "macro_bits": 4.227740727204946,
+      "domains": {
+        "wiki": {
+          "bits": 6.099891304969788,
+          "top1": 0.2861328125,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.857282179640606,
+          "top1": 0.4244384765625,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.2957155350595713,
+          "top1": 0.5255126953125,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.6580738891498186,
+          "top1": 0.677490234375,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "5fb3e47644e46c7077023c3f143d7db03f1d1c75e5cd9e7cf667744ee64d58a9",
+      "first160_sha": "5fb3e47644e46c7077023c3f143d7db03f1d1c75e5cd9e7cf667744ee64d58a9"
+    },
+    {
+      "arm": "muon2",
+      "seed": 61711,
+      "steps": 160,
+      "seconds": 19.375,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "stories": 51200,
+        "wiki": 33792,
+        "cpython": 26624,
+        "python": 52224
+      },
+      "loss": 0.2742522358894348,
+      "optimizer_state_bytes": 1024393556,
+      "training_peak_bytes": 4607629312,
+      "macro_bits": 4.217497139194165,
+      "domains": {
+        "wiki": {
+          "bits": 6.09144102036953,
+          "top1": 0.2860107421875,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.84579633618705,
+          "top1": 0.4251708984375,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.28176405467093,
+          "top1": 0.52587890625,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.650987145549152,
+          "top1": 0.6783447265625,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "5fb3e47644e46c7077023c3f143d7db03f1d1c75e5cd9e7cf667744ee64d58a9",
+      "first160_sha": "5fb3e47644e46c7077023c3f143d7db03f1d1c75e5cd9e7cf667744ee64d58a9"
+    },
+    {
+      "arm": "adamw",
+      "seed": 61711,
+      "steps": 160,
+      "seconds": 10.875,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "stories": 51200,
+        "wiki": 33792,
+        "cpython": 26624,
+        "python": 52224
+      },
+      "loss": 0.29026395082473755,
+      "optimizer_state_bytes": 2014249484,
+      "training_peak_bytes": 4472186368,
+      "macro_bits": 4.23852059544879,
+      "domains": {
+        "wiki": {
+          "bits": 6.107997767627239,
+          "top1": 0.2830810546875,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.869795254780911,
+          "top1": 0.423583984375,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.304627874866128,
+          "top1": 0.5257568359375,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.6716614845208824,
+          "top1": 0.674072265625,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "5fb3e47644e46c7077023c3f143d7db03f1d1c75e5cd9e7cf667744ee64d58a9",
+      "first160_sha": "5fb3e47644e46c7077023c3f143d7db03f1d1c75e5cd9e7cf667744ee64d58a9"
+    }
+  ],
+  "wall": [
+    {
+      "arm": "adamw_wall",
+      "seed": 30247,
+      "steps": 288,
+      "seconds": 19.359000001102686,
+      "schedule_length": 284,
+      "positions": 294912,
+      "domain_positions": {
+        "wiki": 79872,
+        "stories": 67584,
+        "python": 83968,
+        "cpython": 63488
+      },
+      "loss": 0.329578697681427,
+      "optimizer_state_bytes": 2014249484,
+      "training_peak_bytes": 4472186368,
+      "macro_bits": 4.249844107827812,
+      "domains": {
+        "wiki": {
+          "bits": 6.112243991345167,
+          "top1": 0.2850341796875,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.904616001644172,
+          "top1": 0.41650390625,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.3021913021802902,
+          "top1": 0.5228271484375,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.6803251361416187,
+          "top1": 0.677734375,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "6ebb4f43eb6d54509b844b3f8d8055f0edfe051432abfd36890a3bf4b11aba63",
+      "first160_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9",
+      "reference_arm": "muon2",
+      "target_seconds": 19.297000002115965
+    },
+    {
+      "arm": "adamw_wall",
+      "seed": 61711,
+      "steps": 304,
+      "seconds": 20.327999997884035,
+      "schedule_length": 285,
+      "positions": 311296,
+      "domain_positions": {
+        "stories": 84992,
+        "wiki": 65536,
+        "cpython": 67584,
+        "python": 93184
+      },
+      "loss": 0.2456846386194229,
+      "optimizer_state_bytes": 2014249484,
+      "training_peak_bytes": 4469040640,
+      "macro_bits": 4.24815729164402,
+      "domains": {
+        "wiki": {
+          "bits": 6.110066048800945,
+          "top1": 0.28466796875,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.884380961069837,
+          "top1": 0.4197998046875,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.318780016154051,
+          "top1": 0.5235595703125,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.6794021405512467,
+          "top1": 0.675048828125,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "64431380c580a1d5ebc14365128a47465b79aa4a30568ca2d04987d4eef3f55e",
+      "first160_sha": "5fb3e47644e46c7077023c3f143d7db03f1d1c75e5cd9e7cf667744ee64d58a9",
+      "reference_arm": "muon2",
+      "target_seconds": 19.375
+    }
+  ],
+  "parent_macro": 4.186395070588333
+}

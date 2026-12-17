@@ -1,0 +1,89 @@
+{
+  "peak_lr": 1e-05,
+  "results": [
+    {
+      "arm": "adamw",
+      "seed": 30247,
+      "steps": 160,
+      "seconds": 10.641000002622604,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "wiki": 39936,
+        "stories": 35840,
+        "python": 52224,
+        "cpython": 35840
+      },
+      "loss": 0.5636526346206665,
+      "optimizer_state_bytes": 2014249484,
+      "training_peak_bytes": 4470154752,
+      "macro_bits": 4.193550702300854,
+      "domains": {
+        "wiki": {
+          "bits": 6.053372003138065,
+          "top1": 0.28955078125,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.8308112437371165,
+          "top1": 0.42431640625,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.259087409824133,
+          "top1": 0.525634765625,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.6309321525041014,
+          "top1": 0.6806640625,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9",
+      "first160_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9"
+    },
+    {
+      "arm": "muon2",
+      "seed": 30247,
+      "steps": 160,
+      "seconds": 19.15599999949336,
+      "schedule_length": 160,
+      "positions": 163840,
+      "domain_positions": {
+        "wiki": 39936,
+        "stories": 35840,
+        "python": 52224,
+        "cpython": 35840
+      },
+      "loss": 0.561662495136261,
+      "optimizer_state_bytes": 1024393556,
+      "training_peak_bytes": 4607629312,
+      "macro_bits": 4.1912622841337,
+      "domains": {
+        "wiki": {
+          "bits": 6.051261469721794,
+          "top1": 0.2877197265625,
+          "n": 8192
+        },
+        "python": {
+          "bits": 4.827177870320156,
+          "top1": 0.42529296875,
+          "n": 8192
+        },
+        "stories": {
+          "bits": 3.2555220015347004,
+          "top1": 0.525390625,
+          "n": 8192
+        },
+        "cpython": {
+          "bits": 2.631087794958148,
+          "top1": 0.6806640625,
+          "n": 8192
+        }
+      },
+      "schedule_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9",
+      "first160_sha": "d701dfffae2f6db50d081256f61d11cc21e7428681953b49f7741b5516b9edd9"
+    }
+  ]
+}

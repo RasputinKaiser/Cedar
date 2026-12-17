@@ -1,0 +1,24 @@
+# Runtime and training artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.npy
+*.npz
+*.parquet
+*.jsonl
+*.log
+*.tgz
+*.zip
+*.tar.gz
+models/
+data/
+run/
+runs/
+userdata/
