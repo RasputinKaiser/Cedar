@@ -7,7 +7,7 @@ const schema=(properties,required=Object.keys(properties))=>({type:"object",prop
 const rowsSchema={type:"array",maxItems:1000,items:schema({id:{type:"string"},stage:{type:"string",enum:stages},split:{type:"string",enum:splits},source_family:{type:"string"},group:{type:"string"},payload_sha256:{type:"string"},evidence_sha256:{type:"string"}},["id","stage","split","source_family","group"])};
 const required=["protocol_sha256","dataset_sha256","holdout_sha256","conditions_sha256","mode","cohort_n","scored_n","setup_failed_n","success_n","assisted_n","receipt_sha256"];
 const receiptSchema=schema(Object.fromEntries(required.map(x=>[x,x.endsWith("_n")?{type:"integer",minimum:0}:x==="mode"?{type:"string",enum:["native","assisted","synthetic"]}:{type:"string"}])));
-const tool=(name,description,pro,view=false)=>({name,description,inputSchema:schema(pro),annotations:{readOnlyHint:true,openWorldHint:false,destructiveHint:false},...(view?{_meta:{ui:{resourceUri:URI}}}:{})});
+const tool=(name,description,pro,view=false)=>({name,description,inputSchema:schema(pro),annotations:{readOnlyHint:true,openWorldHint:false,destructiveHint:false},...(view?{_meta:{ui:{resourceUri:URI},...(name==="open_research_console"?{"openai/ui":{entrypoints:[{type:"global"}]}}:{})}}:{})});
 const tools=[
  tool("open_research_console","Open the portable Cedar evidence review console; this does not connect to Windows or run experiments.",{},true),
  tool("review_manifest_metadata","Check declared dataset stages and whole-group/source-family/exact digest leakage. This cannot verify files or approve training.",{records:rowsSchema},true),

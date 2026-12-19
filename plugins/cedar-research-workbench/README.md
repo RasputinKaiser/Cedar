@@ -17,3 +17,7 @@ The server provides a Cloudflare-compatible Worker entry at `worker/index.js` fo
 Run `local-worker/server/main.py` with Python 3.10+ from any compatible MCP host. Set `CEDAR_WORKBENCH_ROOT` to an operator-controlled registry directory. See `local-mcp.example.json` and `local-worker/README.md`. No server depends on a ChatGPT extension to work. ChatGPT/Codex can add the embedded panel, and supported clients can pass the same JSON to the core tools. Keep the Windows worker local. Never publish a shell or pipe raw logs into the hosted plugin.
 
 Receipts are ordinary JSON and all assertions label their scope. A simulator receipt is not gameplay; an initialized checkpoint is not trained.
+
+## ChatGPT or Codex sidebar
+
+The no-argument console opener declares an OpenAI global entrypoint. Supporting clients can show it in the main sidebar after the plugin is connected; this metadata is optional for other MCP harnesses. The installed Windows-local worker and hosted read-only console are intentionally separate trust boundaries.
