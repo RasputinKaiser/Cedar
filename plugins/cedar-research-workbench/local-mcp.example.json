@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cedar-local-worker": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/local-worker/server/main.py"
+      ],
+      "env": {
+        "CEDAR_WORKBENCH_ROOT": "/ABSOLUTE/PATH/TO/approved-local-state",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cedar-research-workbench",
+  "version": "0.4.0",
+  "description": "Portable Cedar research evidence tools and optional local executor.",
+  "author": {
+    "name": "RasputinKaiser"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cedar Research Workbench",
+        "shortDescription": "Portable evidence tools",
+        "longDescription": "Review dataset metadata and matched experiment summaries with MCP. An optional local worker audits actual files and runs preregistered experiments. No machine paths are shipped.",
+        "developerName": "RasputinKaiser",
+        "logo": "./assets/cedar.svg",
+        "composerIcon": "./assets/cedar.svg",
+        "defaultPrompt": "Open the research workbench and check a sanitized evidence receipt."
+      }
+    }
+  }
+}

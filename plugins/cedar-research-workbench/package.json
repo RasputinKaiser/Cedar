@@ -1,0 +1,13 @@
+{
+  "name": "cedar-research-workbench-portable",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test review.test.mjs",
+    "stdio": "node stdio.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
