@@ -1,0 +1,20 @@
+{
+  "name": "cedar-research",
+  "interface": {
+    "displayName": "Cedar Research"
+  },
+  "plugins": [
+    {
+      "name": "cedar-research-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cedar-research-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    }
+  ]
+}
