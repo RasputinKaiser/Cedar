@@ -18,6 +18,10 @@ Run `local-worker/server/main.py` with Python 3.10+ from any compatible MCP host
 
 Receipts are ordinary JSON and all assertions label their scope. A simulator receipt is not gameplay; an initialized checkpoint is not trained.
 
-## ChatGPT or Codex sidebar
+## Private run inbox
 
-The no-argument console opener declares an OpenAI global entrypoint. Supporting clients can show it in the main sidebar after the plugin is connected; this metadata is optional for other MCP harnesses. The installed Windows-local worker and hosted read-only console are intentionally separate trust boundaries.
+The hosted MCP adapter adds immutable receipt storage through D1. Only eight fixed summary fields are accepted. No raw logs, paths, files, or prompts are accepted. Scripted collection, simulated proposals, native gameplay, and optimizer candidates have distinct labels. Same ID and payload can be retried; conflicting payloads require a new receipt ID. The stateless Node stdio adapter still exposes the three portable review tools. It intentionally does not write to a hosted database. A generic harness can use the private authenticated MCP endpoint when its authorization flow supports it.
+
+To prepare an owner-private deployment, write the target Project ID and D1 binding `DB` to `.openai/hosting.json`, enable `mcp`, then run `node build.mjs`. Keep the source authenticated by the hosting gateway; use the inbox only for owner-approved aggregate summaries.
+
+The global sidebar is optional OpenAI metadata; other harnesses can ignore it.

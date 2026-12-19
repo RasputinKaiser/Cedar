@@ -1,0 +1,10 @@
+import {mkdir,copyFile,readFile,writeFile,cp} from 'node:fs/promises';
+await mkdir('dist/server',{recursive:true});await mkdir('dist/.openai',{recursive:true});
+const lib=await readFile('inbox.js','utf8');const src=await readFile('worker/index.js','utf8');
+const linked=lib+'\n'+src.replace(/^import .*? from "\.\.\/inbox\.js";\r?\n/,'');
+await writeFile('dist/server/index.js',linked);
+await copyFile('.openai/hosting.json','dist/.openai/hosting.json');
+await cp('drizzle','dist/drizzle',{recursive:true});
+const h=JSON.parse(await readFile('dist/.openai/hosting.json','utf8'));
+if(!h.capabilities?.includes('mcp')||h.d1!=='DB')throw Error('missing binding or mcp capability');
+const mod=await import('./dist/server/index.js');if(typeof mod.default.fetch!=='function')throw Error('missing Worker handler');
