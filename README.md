@@ -1,6 +1,12 @@
 # Cedar native research
 Versioned research harness and aggregate results for a native, randomly initialized local language model. This is not the HemlockOS runtime or a model release. No credentials, model weights, private conversations, external review text, local datasets, or environment binaries are tracked.
 
+## Current status and research handoff
+
+- The native 251.8M model completed **250,003,456 total token exposures**. The separate new-text test scored **3.6824 bits/token**; CPython retention regressed, so text loss alone is not the promotion criterion.
+- Two scripted missed-grip setups passed in Kin & Timber. The clean RGB-vs-blank native recovery benchmark is a separate experiment. Two small physics adapters did not establish robust generalization and were not promoted.
+- See **[Cedar research handoff](docs/RESEARCH_HANDOFF.md)** for exact metrics, what went wrong, source licenses and held-out groups, and a short research brief for Gemini or another reviewer. No weights, raw data, or private working files are included.
+
 ## Experiments
 - Native Cedar 251.8M scratch fit: 8,192 updates, 33,554,432 sampled positions over 9,750,197 source positions, 26m 50s measured fit time on RTX 3090 Ti. Effective batch 4,096 positions. Final saved checkpoint verified; no capability/Level 10 claim from token prediction.
 - Order-sensitive SFT: compare isolated operations and composition separately from ranking or generating programs. Report direct, reversed and both-correct scores. Neither variant qualified for release.
