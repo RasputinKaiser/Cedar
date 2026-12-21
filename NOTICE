@@ -1,0 +1,23 @@
+Cedar license scope
+
+The MIT license in LICENSE applies to the original Cedar source code and
+associated original software documentation owned by the project in this tree.
+The copyright notice uses the public project maintainer's pseudonym.
+
+The license does not grant rights to third-party software, datasets,
+publications, figures, game assets, other materials, or externally trained
+models mentioned or referenced by Cedar. Any third-party content retains its
+own applicable terms and attribution. PyTorch, NumPy, tokenizers, and other
+dependencies are acquired separately under their respective licenses.
+
+The repository does not distribute model checkpoints or weights, tokenizer
+files, optimizer states, raw training corpora, original evaluation inputs, or
+private game assets. This source license does not license any such artifacts
+or grant rights to those materials if obtained elsewhere. The aggregate
+research summaries are provided as evidence of experimental observations;
+published numerical results are not a model or dataset release.
+
+Older Git snapshots and branches may have a different licensing status. Review
+all branches, history, dependencies, and separately distributed artifacts
+before publication. This notice preserves third-party rights and does not
+imply endorsement by, or license grants from, the authors of cited research.

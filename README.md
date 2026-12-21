@@ -26,3 +26,7 @@ The historical scripts use a local lab directory convention and depend on local 
 - [Muon implementation and motivation](https://kellerjordan.github.io/posts/muon/)
 - [Muon is Scalable for LLM Training](https://arxiv.org/abs/2502.16982)
 - [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)
+
+## License
+
+Original Cedar source code and associated original software documentation in this tree are available under the [MIT License](LICENSE). See [NOTICE](NOTICE) for third-party and artifact boundaries. No model weights, raw datasets, tokenizer artifacts, or game assets are distributed or licensed by this source release.
