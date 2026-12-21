@@ -1,0 +1,44 @@
+{
+  "scope": "Aggregate extraction of internal text-training and repeatedly viewed development-panel receipts, 2026-12-21. No original checkpoints, raw data, sample-level outputs or private paths.",
+  "architecture": {
+    "parameters": 517566976,
+    "width": 1472,
+    "vocab": 4096,
+    "context": 512,
+    "gated_convolution_blocks": 18,
+    "causal_attention_blocks": 5
+  },
+  "run": {
+    "step": 18311,
+    "total_token_exposures": 75001856,
+    "stage_token_exposures": 25001984,
+    "total_optimizer_seconds": 8508.282000016421,
+    "stage_optimizer_seconds": 3584.9220000095665,
+    "peak_allocated_bytes": 10765007360,
+    "checkpoint_sha256_reported_by_evaluation": "7f6735d83313d5f87682f4bf6aba6bc79aa042b538faa0f65cae165c53576db8",
+    "training_receipt_sha256": "869208d868119ca111a665cd2578ac5283d4f936e314ff5681a01990cab1ae05",
+    "saved_resume_sha256_reported_by_receipt": "02528f27cbe280e2ce7d1beb016040f2f62c93fee4463c837885730692c8f7e9"
+  },
+  "development_evaluation": {
+    "scope": "same seven repeatedly viewed development panels; before/after lineage, not width-matched or final game evaluation",
+    "receipt_sha256": "09e747d88f5f95d308654653c2c2aafb65c35916c10b7d422f695c23b522dc6a",
+    "paired_panels": [
+      {"domain":"wiki","windows":96,"prior_bpt":5.68841357032458,"current_bpt":5.428511704007785,"windows_improved":91},
+      {"domain":"python","windows":96,"prior_bpt":3.9104274747272334,"current_bpt":3.804414864629507,"windows_improved":76},
+      {"domain":"stories","windows":96,"prior_bpt":4.265841888884704,"current_bpt":4.08383234590292,"windows_improved":96},
+      {"domain":"cpython","windows":96,"prior_bpt":4.09756559630235,"current_bpt":4.074270663162072,"windows_improved":56},
+      {"domain":"english_test","windows":96,"prior_bpt":4.798164496819179,"current_bpt":4.628195598721504,"windows_improved":89},
+      {"domain":"english_validation","windows":96,"prior_bpt":4.834985909362634,"current_bpt":4.672867303093274,"windows_improved":90},
+      {"domain":"gutenberg_held","windows":96,"prior_bpt":4.219943995277087,"current_bpt":4.062856309115887,"windows_improved":96}
+    ]
+  },
+  "subsequent_continuation": {
+    "step": 18349,
+    "total_token_exposures": 75157504,
+    "fresh_exposures_since_step_18311": 155648,
+    "chunk_optimizer_seconds": 21.452999999999975,
+    "training_receipt_sha256": "ca758ac1e44a4233f079ff75395dfc8487dbba3f093b866db9c077247c531329",
+    "saved_resume_sha256_reported_by_receipt": "358e720fb8fdb4fb48c394feabf3b2e654ac22da31419691fd54f30c0ae89e42",
+    "evaluation": "not evaluated at this saved step"
+  }
+}

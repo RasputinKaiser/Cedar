@@ -1,12 +1,12 @@
 # Cedar research handoff
 
-**Snapshot: December 19, 2026 (US Eastern).** This is a project and evidence brief, not a model release, a claim of general competence, or instructions to access a workstation. The GitHub repository shares source and aggregate results. It does not carry raw datasets, saved weights, private logs, credentials, or tool permissions.
+**Historical snapshot: December 19, 2026.** For the subsequent 517.6M text-training milestones and development evaluation, see [December 21 aggregate receipts](TRAINING_STATUS_2026-12-21.md). This is a project and evidence brief, not a model release, a claim of general competence, or instructions to access a workstation. The GitHub repository shares source and aggregate results. It does not carry raw datasets, saved weights, private logs, credentials, or tool permissions.
 
 ## What Cedar is
 
 - **Native Cedar** is a local model trained from random initialization. The completed text model has 251,781,120 parameters, a 4,096-entry BPE tokenizer, and a 512-token pretraining context. Its 18 gated convolution blocks are interleaved with five causal attention blocks using rotary positions.
 - **Kin & Timber** is the target game. The game runs the physical world; Cedar is meant to choose the controls live using player-facing inputs. The intended progression is walk, gather, handle objects, recover from mistakes, and build. Benchmarks and teacher demos are not gameplay by Cedar.
-- **Qwen** proposes cases and reviews data. **Astra** helps build and review experiments. Neither chooses actions for native Cedar during a live test. The 518M scratch challenger was initialized and forward-tested but has no training exposures.
+- **Qwen** proposes cases and reviews data. **Astra** helps build and review experiments. Neither chooses actions for native Cedar during a live test. At this historical snapshot, the 518M scratch challenger had been initialized and forward-tested but had no training exposures. The December 21 update supersedes that training status.
 
 ## Completed training and measured results
 
